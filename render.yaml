@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: nimbuslab-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ROLL_NUMBER
+        value: "00" # Replace with your actual roll number before deploying!
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        sync: false # Set to your Vercel frontend URL, e.g. https://nimbuslab.vercel.app
+      - key: DATABASE_URL
+        sync: false # Set to your free Neon or Supabase Postgres connection string

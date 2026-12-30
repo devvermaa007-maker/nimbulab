@@ -1,0 +1,14 @@
+{
+  "name": "nimbuslab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NimbusLab — Mini IaaS Cloud Console (Virtualization, Resource Pooling, Multi-tenancy, Measured Service & Elasticity)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test"
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+dist/
+
+# Environment variables
+.env
+.env.local
+server/.env
+client/.env
+client/.env.local
+
+# Local runtime database (re-seeded cleanly on startup)
+server/data/*.json
+server/data/*.tmp
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
